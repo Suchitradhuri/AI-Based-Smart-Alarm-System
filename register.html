@@ -1,0 +1,222 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ACT2WAKE - Register</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #fce4ec, #e8dff5);
+        }
+
+        .register-box {
+            width: 90%;
+            max-width: 400px;
+            padding: 35px;
+            background: white;
+            border-radius: 18px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+            text-align: center;
+        }
+
+        h1 {
+            color: #704b70;
+            margin-bottom: 8px;
+        }
+
+        p {
+            color: #777;
+            margin-bottom: 25px;
+        }
+
+        input {
+            width: 100%;
+            padding: 13px;
+            margin: 10px 0;
+            border: 1px solid #ddd;
+            border-radius: 9px;
+            font-size: 15px;
+        }
+
+        button {
+            width: 100%;
+            padding: 13px;
+            margin-top: 15px;
+            border: none;
+            border-radius: 9px;
+            background: #9b72aa;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #80568f;
+        }
+
+        #message {
+            margin-top: 15px;
+            font-size: 14px;
+        }
+
+        a {
+            color: #80568f;
+            text-decoration: none;
+        }
+
+        .login-link {
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="register-box">
+
+        <h1>ACT2WAKE</h1>
+        <p>Create your account and wake up on time!</p>
+
+        <form id="registerForm">
+
+            <input
+                type="text"
+                id="username"
+                placeholder="Enter username"
+                required
+            >
+
+            <input
+                type="password"
+                id="password"
+                placeholder="Create password"
+                required
+            >
+
+            <input
+                type="password"
+                id="confirmPassword"
+                placeholder="Confirm password"
+                required
+            >
+
+            <button type="submit">Create Account</button>
+
+        </form>
+
+        <div id="message"></div>
+
+        <div class="login-link">
+            Already have an account?
+            <a href="login.html">Login</a>
+        </div>
+
+    </div>
+
+    <script>
+        const registerForm =
+            document.getElementById("registerForm");
+
+        registerForm.addEventListener("submit", async function(event) {
+
+            event.preventDefault();
+
+            const username =
+                document.getElementById("username").value.trim();
+
+            const password =
+                document.getElementById("password").value;
+
+            const confirmPassword =
+                document.getElementById("confirmPassword").value;
+
+            const message =
+                document.getElementById("message");
+
+            const mode = localStorage.getItem("userMode");
+
+            if (password !== confirmPassword) {
+                message.innerText = "Passwords do not match.";
+                message.style.color = "red";
+                return;
+            }
+
+            if (password.length < 6) {
+                message.innerText =
+                    "Password must contain at least 6 characters.";
+                message.style.color = "red";
+                return;
+            }
+
+            if (!mode) {
+                message.innerText =
+                    "Please select Single User or Family/Hostel first.";
+                message.style.color = "red";
+                return;
+            }
+
+            try {
+
+                const response = await fetch(
+                    "http://127.0.0.1:5000/api/register",
+                    {
+                        method: "POST",
+
+                        headers: {
+                            "Content-Type": "application/json"
+                        },
+
+                        body: JSON.stringify({
+                            username: username,
+                            password: password,
+                            mode: mode
+                        })
+                    }
+                );
+
+                const data = await response.json();
+
+                message.innerText = data.message;
+
+                if (response.ok) {
+
+                    message.style.color = "green";
+
+                    setTimeout(function() {
+                        window.location.href = "login.html";
+                    }, 1500);
+
+                } else {
+
+                    message.style.color = "red";
+
+                }
+
+            } catch (error) {
+
+                message.innerText =
+                    "Unable to connect to the server.";
+
+                message.style.color = "red";
+
+                console.error(error);
+
+            }
+
+        });
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ACT2WAKE - Speech Challenge</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>ACT2WAKE</h1>
+        <p class="subtitle">Wake up and speak!</p>
+
+        <div class="activity-box">
+
+            <h2>Read a Sentence Aloud</h2>
+
+            <p id="sentence">
+                The early bird catches the worm.
+            </p>
+
+            <button onclick="startSpeechRecognition()">
+                Start Speaking 🎤
+            </button>
+
+            <p id="speechResult"></p>
+
+            <p id="speechStatus"></p>
+
+        </div>
+
+    </div>
+
+    <script src="speech.js"></script>
+
+</body>
+</html>

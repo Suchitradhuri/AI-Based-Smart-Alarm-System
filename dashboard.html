@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ACT2WAKE - Dashboard</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Poppins:wght@400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+
+<body>
+
+    <div class="dashboard-container">
+
+
+        <!-- =========================
+             HEADER
+        ========================== -->
+
+        <header class="dashboard-header">
+
+            <div class="brand">
+
+                <div class="brand-icon">
+                    <i class="fa-solid fa-bell"></i>
+                </div>
+
+                <div>
+                    <h1>ACT2WAKE</h1>
+
+                    <p>
+                        Smart Wake-Up System
+                    </p>
+                </div>
+
+            </div>
+
+
+            <!-- User information -->
+
+            <div class="user-info">
+
+                <div class="user-icon">
+                    <i class="fa-solid fa-user"></i>
+                </div>
+
+                <div>
+                    <strong id="dashboardUsername">
+                        User
+                    </strong>
+
+                    <span id="dashboardMode">
+                        User Mode
+                    </span>
+                </div>
+
+            </div>
+
+        </header>
+
+
+
+        <!-- =========================
+             WELCOME SECTION
+        ========================== -->
+
+        <section class="welcome-section">
+
+            <div>
+
+                <p class="welcome-small">
+                    ✦ YOUR SMART WAKE-UP SPACE
+                </p>
+
+                <h2><span id="greeting">Good Morning</span>, <span id="welcomeUsername">User</span>!</h2>
+
+                <p>
+                    Set your alarms and let ACT2WAKE
+                    help you start your day.
+                </p>
+
+            </div>
+
+
+            <!-- Add Alarm -->
+
+            <button class="add-alarm-button" onclick="openAddAlarm()">
+
+                <i class="fa-solid fa-plus"></i>
+
+                Add Alarm
+
+            </button>
+
+        </section>
+
+
+
+        <!-- =========================
+             ALARM SECTION
+        ========================== -->
+
+        <section class="alarm-section">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <h2>
+                        <i class="fa-regular fa-clock"></i>
+                        Your Alarms
+                    </h2>
+
+                    <p>
+                        Manage your scheduled alarms
+                    </p>
+
+                </div>
+
+                <span id="alarmCount">
+                    0 Alarms
+                </span>
+
+            </div>
+
+
+
+            <!-- Alarm Cards -->
+
+            <div id="alarmList">
+
+                <!-- Alarm cards will appear here -->
+
+            </div>
+
+
+            <!-- No Alarm Message -->
+
+            <div id="noAlarmMessage" class="no-alarm">
+
+                <div class="no-alarm-icon">
+
+                    <i class="fa-regular fa-bell-slash"></i>
+
+                </div>
+
+                <h3>
+                    No alarms yet
+                </h3>
+
+                <p>
+                    Add your first alarm to get started.
+                </p>
+
+                <button onclick="openAddAlarm()">
+                    + Add alarm
+                    <i class="fa-solid fa-plus"></i>
+                    Add Your First Alarm
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =========================
+             WAKE-UP ACTIVITIES
+        ========================== -->
+
+        <section class="activity-info">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <h2>
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                        Wake-Up Activities
+                    </h2>
+
+                    <p>
+                        ACT2WAKE randomly assigns one activity
+                        when your alarm rings.
+                    </p>
+
+                </div>
+
+                <span class="random-badge">
+                    <i class="fa-solid fa-dice"></i>
+                    RANDOM
+                </span>
+
+            </div>
+
+
+            <div class="activity-cards">
+
+
+                <!-- Clap -->
+
+                <div class="activity-card">
+
+                    <div class="activity-icon">
+                        <i class="fa-solid fa-hands-clapping"></i>
+                    </div>
+
+                    <h3>
+                        Clap Detection
+                    </h3>
+
+                    <p>
+                        Complete the required clap task
+                        to stop the alarm.
+                    </p>
+
+                </div>
+
+
+                <!-- Reading -->
+
+                <div class="activity-card">
+
+                    <div class="activity-icon">
+                        <i class="fa-solid fa-microphone"></i>
+                    </div>
+
+                    <h3>
+                        Read a Sentence
+                    </h3>
+
+                    <p>
+                        Read the displayed sentence
+                        aloud for verification.
+                    </p>
+
+                </div>
+
+
+                <!-- Math -->
+
+                <div class="activity-card">
+
+                    <div class="activity-icon">
+                        <i class="fa-solid fa-calculator"></i>
+                    </div>
+
+                    <h3>
+                        Math Challenge
+                    </h3>
+
+                    <p>
+                        Solve a simple math problem
+                        to complete the task.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =========================
+             HOW IT WORKS
+        ========================== -->
+
+        <section class="how-section">
+
+            <h2>
+                <i class="fa-solid fa-route"></i>
+                How ACT2WAKE Works
+            </h2>
+
+
+            <div class="steps">
+
+
+                <div class="step">
+
+                    <div class="step-number">
+                        1
+                    </div>
+
+                    <div>
+                        <strong>
+                            Set Alarm
+                        </strong>
+
+                        <p>
+                            Choose time, repeat days
+                            and sound.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <div class="step">
+
+                    <div class="step-number">
+                        2
+                    </div>
+
+                    <div>
+                        <strong>
+                            Alarm Rings
+                        </strong>
+
+                        <p>
+                            Your scheduled alarm
+                            starts.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <div class="step">
+
+                    <div class="step-number">
+                        3
+                    </div>
+
+                    <div>
+                        <strong>
+                            Random Activity
+                        </strong>
+
+                        <p>
+                            System assigns one
+                            wake-up activity.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="step">
+
+                    <div class="step-number">
+                        4
+                    </div>
+
+                    <div>
+
+                        <strong>
+                            Verify & Wake
+                        </strong>
+
+                        <p>
+                            Complete correctly
+                            to stop the alarm.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- Footer -->
+
+        <footer>
+
+            <span>
+                ✦ ACT2WAKE
+            </span>
+
+            <span>
+                Smart Wake-Up System
+            </span>
+
+        </footer>
+
+    </div>
+
+
+    <!-- Activity Overlay -->
+<div id="activityOverlay" class="activity-overlay">
+
+    <div class="activity-window">
+
+        <iframe
+            id="activityFrame"
+            src=""
+            allow="microphone"
+            title="Wake-Up Activity">
+        </iframe>
+
+    </div>
+
+</div>
+
+<!-- Mission Accomplished Message -->
+<div id="successMessage" class="success-message">
+
+    <div class="success-card">
+
+        <h1>MISSION ACCOMPLISHED! 🫡</h1>
+
+        <h2>Congratulations, Sleepyhead! 😂</h2>
+
+        <p>
+            The bed lost. You won.
+        </p>
+
+        <h3>Now go conquer the world! 🌍✨</h3>
+
+        <div class="success-footer">
+            Have an amazing day! 💗
+        </div>
+
+        <button
+            class="success-button"
+            onclick="closeSuccessMessage()">
+            THANK YOU! 💗
+        </button>
+
+    </div>
+
+</div>
+
+<!-- Alarm Audio -->
+<audio id="alarmAudio" preload="auto"></audio>
+
+<!-- JavaScript -->
+<script src="script.js"></script>
+</body>
+
+</html>

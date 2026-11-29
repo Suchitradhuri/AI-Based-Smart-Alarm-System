@@ -1,0 +1,2209 @@
+/* /* /* ==============================
+   USER MODE PAGE
+================================ */
+
+.mode-container {
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+
+    background:
+        radial-gradient(circle at top left,
+        #8B6F5A,
+        transparent 35%),
+
+        radial-gradient(circle at bottom right,
+        #E8D8C3,
+        transparent 40%),
+
+        linear-gradient(135deg,
+        #4A1F2D,
+        #6A3B45,
+        #8B6F5A);
+
+    position: relative;
+    overflow: hidden;
+}
+
+
+.mode-card {
+    width: 100%;
+    max-width: 480px;
+
+    padding: 45px;
+
+    background: rgba(255, 248, 231, 0.96);
+
+    border-radius: 25px;
+
+    text-align: center;
+
+    box-shadow:
+        0 20px 50px rgba(40, 15, 25, 0.30);
+}
+
+
+/* Alarm icon */
+
+.mode-icon {
+    width: 70px;
+    height: 70px;
+
+    margin: 0 auto 15px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 50%;
+
+    background:
+        linear-gradient(135deg,
+        #8B6F5A,
+        #4A1F2D);
+
+    color: #FFF8E7;
+
+    font-size: 28px;
+}
+
+
+/* ACT2WAKE */
+
+.mode-card h1 {
+    margin: 5px 0;
+
+    font-family: 'Cinzel', serif;
+
+    font-size: 36px;
+
+    letter-spacing: 4px;
+
+    color: #4A1F2D;
+}
+
+
+.mode-tagline {
+    color: #8B6F5A;
+
+    font-size: 13px;
+
+    margin-bottom: 15px;
+}
+
+
+.decorative-line {
+    color: #8B6F5A;
+
+    letter-spacing: 8px;
+
+    margin-bottom: 25px;
+}
+
+
+/* Heading */
+
+.mode-card h2 {
+    color: #4A1F2D;
+
+    margin-bottom: 5px;
+}
+
+
+.mode-description {
+    color: #8B6F5A;
+
+    font-size: 13px;
+
+    margin-bottom: 25px;
+}
+
+
+/* Mode buttons */
+
+.mode-button {
+    width: 100%;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    padding: 17px;
+
+    margin-top: 15px;
+
+    border: 2px solid #D8C2A8;
+
+    border-radius: 15px;
+
+    background: #FFF8E7;
+
+    color: #4A1F2D;
+
+    cursor: pointer;
+
+    text-align: left;
+
+    transition: 0.3s;
+}
+
+
+.mode-button > i:first-child {
+    font-size: 22px;
+
+    color: #8B6F5A;
+}
+
+
+.mode-button > i:last-child {
+    margin-left: auto;
+
+    color: #8B6F5A;
+}
+
+
+.mode-button span {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 3px;
+}
+
+
+.mode-button strong {
+    font-size: 15px;
+}
+
+
+.mode-button small {
+    color: #8B6F5A;
+
+    font-size: 12px;
+}
+
+
+/* Hover effect */
+
+.mode-button:hover {
+    transform: translateY(-3px);
+
+    border-color: #8B6F5A;
+
+    background: #E8D8C3;
+
+    box-shadow:
+        0 8px 20px rgba(74, 31, 45, 0.15);
+}
+
+/* ==============================
+   LOGIN PAGE
+================================ */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+
+/* Background */
+
+.login-container {
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+
+    background:
+        radial-gradient(
+            circle at top left,
+            #E8D8C3 0%,
+            transparent 35%
+        ),
+
+        radial-gradient(
+            circle at bottom right,
+            #E8D8C3 0%,
+            transparent 40%
+        ),
+
+        linear-gradient(
+            135deg,
+            #4A1F2D,
+            #6A3B45,
+            #8B6F5A
+        );
+
+    position: relative;
+    overflow: hidden;
+}
+
+
+/* Login Card */
+
+.login-box {
+    width: 100%;
+    max-width: 430px;
+
+    padding: 40px;
+
+    background: rgba(255, 248, 231, 0.96);
+
+    border-radius: 25px;
+
+    text-align: center;
+
+    box-shadow:
+        0 20px 50px rgba(40, 15, 25, 0.30);
+
+    position: relative;
+    z-index: 2;
+}
+
+
+/* Alarm Icon */
+
+.alarm-icon {
+    width: 65px;
+    height: 65px;
+
+    margin: 0 auto 15px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 50%;
+
+    background:
+        linear-gradient(
+            135deg,
+            #8B6F5A,
+            #8B6F5A
+        );
+
+    color: white;
+
+    font-size: 27px;
+
+    box-shadow:
+        0 8px 20px rgba(74, 31, 45, 0.25);
+}
+
+
+/* ACT2WAKE */
+
+.app-name {
+    margin: 5px 0;
+
+    font-family: 'Cinzel', serif;
+
+    font-size: 34px;
+
+    letter-spacing: 4px;
+
+    color: #4A1F2D;
+}
+
+
+/* Tagline */
+
+.tagline {
+    margin-top: 5px;
+    margin-bottom: 20px;
+
+    font-size: 13px;
+
+    color: #8B6F5A;
+}
+
+
+/* Small Heading */
+
+.small-line {
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    gap: 8px;
+
+    margin-bottom: 22px;
+
+    font-size: 10px;
+
+    letter-spacing: 1.5px;
+
+    color: #8B6F5A;
+}
+
+
+/* Selected Mode */
+
+.selected-mode {
+    padding: 10px;
+
+    margin-bottom: 25px;
+
+    border-radius: 10px;
+
+    background: #E8D8C3;
+
+    color: #4A1F2D;
+
+    font-size: 14px;
+
+    font-weight: 600;
+}
+
+
+/* Labels */
+
+.login-box label {
+    display: block;
+
+    text-align: left;
+
+    margin-top: 16px;
+    margin-bottom: 7px;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    color: #4A1F2D;
+}
+
+.login-box label i {
+    margin-right: 7px;
+
+    color: #8B6F5A;
+}
+
+
+/* Input Boxes */
+
+.login-box input {
+    width: 100%;
+
+    padding: 14px 15px;
+
+    border: 2px solid #D8C2A8;
+
+    border-radius: 11px;
+
+    background: #FFF8E7;
+
+    font-family: 'Poppins', sans-serif;
+
+    font-size: 14px;
+
+    outline: none;
+
+    transition: 0.3s;
+}
+
+
+/* Highlight input when clicked */
+
+.login-box input:focus {
+    border-color: #8B6F5A;
+
+    background: #FFF8E7;
+
+    box-shadow:
+        0 0 0 4px rgba(139, 111, 90, 0.15),
+        0 5px 15px rgba(74, 31, 45, 0.10);
+}
+
+
+/* Placeholder */
+
+.login-box input::placeholder {
+    color: #8B6F5A;
+}
+
+
+/* Login Button */
+
+.login-button {
+    width: 100%;
+
+    margin-top: 25px;
+
+    padding: 14px;
+
+    border: none;
+
+    border-radius: 11px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #4A1F2D,
+            #8B6F5A
+        );
+
+    color: white;
+
+    font-family: 'Poppins', sans-serif;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+    box-shadow:
+        0 8px 18px rgba(74, 31, 45, 0.25);
+}
+
+
+/* Login hover */
+
+.login-button:hover {
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 12px 22px rgba(74, 31, 45, 0.30);
+}
+
+
+/* Error */
+
+.error-message {
+    color: #b33a4a;
+
+    font-size: 13px;
+
+    margin-top: 12px;
+}
+
+
+/* Back Button */
+
+.back-button {
+    width: 100%;
+
+    margin-top: 12px;
+
+    padding: 11px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background: #E8D8C3;
+
+    color: #4A1F2D;
+
+    font-family: 'Poppins', sans-serif;
+
+    font-size: 14px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.back-button:hover {
+    background: #D8C2A8;
+}
+
+
+/* Decorative Stars */
+
+.star {
+    position: absolute;
+
+    color: rgba(255, 248, 231, 0.75);
+
+    font-size: 28px;
+
+    z-index: 1;
+}
+
+.star-one {
+    top: 12%;
+    left: 18%;
+}
+
+.star-two {
+    bottom: 17%;
+    right: 17%;
+
+    font-size: 35px;
+}
+
+.star-three {
+    top: 25%;
+    right: 20%;
+
+    font-size: 20px;
+}
+
+
+/* =================================
+   DASHBOARD
+================================= */
+
+.dashboard-container {
+    min-height: 100vh;
+
+    padding: 25px 6% 40px;
+
+    background:
+        radial-gradient(
+            circle at top left,
+            #E8D8C3 0%,
+            transparent 30%
+        ),
+
+        radial-gradient(
+            circle at bottom right,
+            #E8D8C3 0%,
+            transparent 35%
+        ),
+
+        linear-gradient(
+            135deg,
+            #4A1F2D,
+            #6A3B45,
+            #8B6F5A
+        );
+}
+
+
+/* =================================
+   HEADER
+================================= */
+
+.dashboard-header {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-bottom: 35px;
+
+    color: white;
+}
+
+
+.brand {
+    display: flex;
+
+    align-items: center;
+
+    gap: 13px;
+}
+
+
+.brand-icon {
+    width: 48px;
+    height: 48px;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 14px;
+
+    background: rgba(255,255,255,0.18);
+
+    font-size: 20px;
+}
+
+
+.brand h1 {
+    margin: 0;
+
+    font-family: 'Cinzel', serif;
+
+    letter-spacing: 3px;
+
+    font-size: 24px;
+}
+
+
+.brand p {
+    margin: 2px 0 0;
+
+    font-size: 11px;
+
+    opacity: 0.8;
+}
+
+
+/* User */
+
+.user-info {
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    padding: 9px 14px;
+
+    border-radius: 14px;
+
+    background: rgba(255,255,255,0.12);
+}
+
+
+.user-icon {
+    width: 36px;
+    height: 36px;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 50%;
+
+    background: rgba(255,255,255,0.2);
+}
+
+
+.user-info strong {
+    display: block;
+
+    font-size: 13px;
+}
+
+
+.user-info span {
+    display: block;
+
+    font-size: 10px;
+
+    opacity: 0.75;
+}
+
+
+/* =================================
+   WELCOME
+================================= */
+
+.welcome-section {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 20px;
+
+    padding: 30px;
+
+    margin-bottom: 25px;
+
+    border-radius: 24px;
+
+    background: rgba(255,248,231,0.96);
+
+    box-shadow:
+        0 15px 35px rgba(40,15,25,0.20);
+}
+
+
+.welcome-small {
+    color: #8B6F5A;
+
+    font-size: 11px;
+
+    font-weight: 600;
+
+    letter-spacing: 1px;
+}
+
+
+.welcome-section h2 {
+    margin: 5px 0;
+
+    color: #4A1F2D;
+
+    font-size: 28px;
+}
+
+
+.welcome-section h2 span {
+    color: #8B6F5A;
+}
+
+
+.welcome-section p:last-child {
+    margin-bottom: 0;
+
+    color: #8B6F5A;
+
+    font-size: 13px;
+}
+
+
+/* Add Alarm */
+
+.add-alarm-button {
+    padding: 14px 22px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #4A1F2D,
+            #8B6F5A
+        );
+
+    color: white;
+
+    font-family: 'Poppins', sans-serif;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 8px 18px rgba(110,55,80,0.25);
+
+    transition: 0.3s;
+}
+
+
+.add-alarm-button:hover {
+    transform: translateY(-2px);
+}
+
+
+/* =================================
+   ALARM SECTION
+================================= */
+
+.alarm-section,
+.activity-info,
+.how-section {
+    padding: 28px;
+
+    margin-bottom: 25px;
+
+    border-radius: 24px;
+
+    background: rgba(255,248,231,0.96);
+
+    box-shadow:
+        0 15px 35px rgba(40,15,25,0.18);
+}
+
+
+.section-heading {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-bottom: 20px;
+}
+
+
+.section-heading h2 {
+    margin: 0;
+
+    color: #4A1F2D;
+
+    font-size: 20px;
+}
+
+
+.section-heading h2 i {
+    color: #8B6F5A;
+
+    margin-right: 7px;
+}
+
+
+.section-heading p {
+    margin: 5px 0 0;
+
+    color: #8B6F5A;
+
+    font-size: 12px;
+}
+
+
+#alarmCount {
+    padding: 7px 12px;
+
+    border-radius: 20px;
+
+    background: #E8D8C3;
+
+    color: #4A1F2D;
+
+    font-size: 11px;
+
+    font-weight: 600;
+}
+
+
+/* =================================
+   ALARM CARD
+================================= */
+
+.alarm-card {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 15px;
+
+    padding: 20px;
+
+    margin-bottom: 14px;
+
+    border: 1px solid #D8C2A8;
+
+    border-radius: 17px;
+
+    background: #FFF8E7;
+
+    transition: 0.3s;
+}
+
+
+.alarm-card:hover {
+    border-color: #8B6F5A;
+
+    box-shadow:
+        0 6px 18px rgba(74,31,45,0.08);
+}
+
+
+.alarm-time {
+    display: flex;
+
+    align-items: center;
+
+    gap: 13px;
+}
+
+
+.alarm-time-icon {
+    width: 45px;
+    height: 45px;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 12px;
+
+    background: #E8D8C3;
+
+    color: #8B6F5A;
+}
+
+
+.alarm-time h3 {
+    margin: 0;
+
+    color: #4A1F2D;
+
+    font-size: 24px;
+}
+
+
+.alarm-details {
+    margin-top: 4px;
+
+    color: #8B6F5A;
+
+    font-size: 11px;
+}
+
+
+.alarm-actions {
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+}
+
+
+.alarm-actions button {
+    border: none;
+
+    border-radius: 9px;
+
+    padding: 9px 11px;
+
+    cursor: pointer;
+
+    font-family: 'Poppins', sans-serif;
+}
+
+
+.edit-button {
+    background: #E8D8C3;
+
+    color: #4A1F2D;
+}
+
+
+.delete-button {
+    background: #E8D8C3;
+
+    color: #4A1F2D;
+}
+
+
+/* Toggle */
+
+.toggle {
+    width: 43px;
+    height: 23px;
+
+    border-radius: 20px;
+
+    background: #B9A795;
+
+    cursor: pointer;
+
+    position: relative;
+
+    border: none;
+}
+
+
+.toggle.active {
+    background: #8B6F5A;
+}
+
+
+.toggle::after {
+    content: "";
+
+    position: absolute;
+
+    width: 17px;
+    height: 17px;
+
+    top: 3px;
+    left: 3px;
+
+    border-radius: 50%;
+
+    background: #FFF8E7;
+
+    transition: 0.3s;
+}
+
+
+.toggle.active::after {
+    transform: translateX(20px);
+}
+
+
+/* =================================
+   NO ALARM
+================================= */
+
+.no-alarm {
+    text-align: center;
+
+    padding: 30px;
+
+    border: 2px dashed #D8C2A8;
+
+    border-radius: 16px;
+}
+
+
+.no-alarm-icon {
+    font-size: 30px;
+
+    color: #8B6F5A;
+}
+
+
+.no-alarm h3 {
+    color: #4A1F2D;
+
+    margin: 10px 0 5px;
+}
+
+
+.no-alarm p {
+    color: #8B6F5A;
+
+    font-size: 12px;
+}
+
+
+.no-alarm button {
+    padding: 10px 17px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background: #E8D8C3;
+
+    color: #4A1F2D;
+
+    cursor: pointer;
+}
+
+
+/* =================================
+   ACTIVITIES
+================================= */
+
+.random-badge {
+    padding: 8px 12px;
+
+    border-radius: 20px;
+
+    background: #E8D8C3;
+
+    color: #4A1F2D;
+
+    font-size: 10px;
+
+    font-weight: 600;
+}
+
+
+.activity-cards {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 15px;
+}
+
+
+.activity-card {
+    padding: 20px;
+
+    border: 1px solid #D8C2A8;
+
+    border-radius: 16px;
+
+    background: #FFF8E7;
+}
+
+
+.activity-icon {
+    width: 43px;
+    height: 43px;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 12px;
+
+    background: #E8D8C3;
+
+    color: #8B6F5A;
+
+    font-size: 18px;
+
+    margin-bottom: 12px;
+}
+
+
+.activity-card h3 {
+    margin: 0 0 7px;
+
+    color: #4A1F2D;
+
+    font-size: 14px;
+}
+
+
+.activity-card p {
+    margin: 0;
+
+    color: #8B6F5A;
+
+    font-size: 11px;
+
+    line-height: 1.6;
+}
+
+
+/* =================================
+   HOW IT WORKS
+================================= */
+
+.steps {
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 15px;
+}
+
+
+.step {
+    display: flex;
+
+    gap: 10px;
+
+    padding: 15px;
+
+    border-radius: 14px;
+
+    background: #FFF8E7;
+}
+
+
+.step-number {
+    min-width: 30px;
+    height: 30px;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 50%;
+
+    background: #E8D8C3;
+
+    color: #8B6F5A;
+
+    font-weight: 600;
+
+    font-size: 12px;
+}
+
+
+.step strong {
+    color: #4A1F2D;
+
+    font-size: 12px;
+}
+
+
+.step p {
+    margin: 4px 0 0;
+
+    color: #8B6F5A;
+
+    font-size: 10px;
+
+    line-height: 1.5;
+}
+
+
+/* =================================
+   FOOTER
+================================= */
+
+footer {
+    display: flex;
+
+    justify-content: space-between;
+
+    color: rgba(255,255,255,0.7);
+
+    font-size: 10px;
+
+    padding: 10px 5px;
+}
+
+
+/* =================================
+   RESPONSIVE
+================================= */
+
+@media (max-width: 800px) {
+
+    .activity-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .steps {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    .dashboard-container {
+        padding: 15px;
+    }
+
+    .dashboard-header {
+        align-items: flex-start;
+    }
+
+    .user-info {
+        padding: 7px;
+    }
+
+    .welcome-section {
+        flex-direction: column;
+
+        align-items: flex-start;
+    }
+
+    .add-alarm-button {
+        width: 100%;
+    }
+
+    .alarm-card {
+        flex-direction: column;
+
+        align-items: flex-start;
+    }
+
+    .alarm-actions {
+        width: 100%;
+    }
+
+    .steps {
+        grid-template-columns: 1fr;
+    }
+
+    footer {
+        flex-direction: column;
+
+        gap: 5px;
+    }
+}
+
+/* ADD ALARM PAGE */
+
+.add-alarm-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
+.add-alarm-card {
+    width: 450px;
+    background: #FFF8E7;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+}
+
+.alarm-page-icon {
+    width: 60px;
+    height: 60px;
+    margin: auto;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #E8D8C3;
+    color: #4A1F2D;
+    font-size: 25px;
+}
+
+.add-alarm-card h1 {
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+.alarm-page-subtitle {
+    text-align: center;
+    color: #8B6F5A;
+    margin-bottom: 25px;
+}
+
+
+/* Labels */
+
+.add-alarm-card > label,
+.status-label {
+    display: block;
+    margin-top: 18px;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+
+/* Input and Select */
+
+.add-alarm-card input[type="time"],
+.add-alarm-card select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #D8C2A8;
+    border-radius: 10px;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+
+/* Days */
+
+.days-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.day {
+    padding: 8px 10px;
+    background: #E8D8C3;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+
+/* Status */
+
+.status-container {
+    display: flex;
+    gap: 25px;
+}
+
+
+/* Buttons */
+
+.alarm-buttons {
+    display: flex;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+.save-alarm-button,
+.cancel-alarm-button {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.save-alarm-button {
+    background: #4A1F2D;
+    color: white;
+}
+
+.cancel-alarm-button {
+    background: #E8D8C3;
+    color: #4A1F2D;
+}
+
+
+/* Message */
+
+#alarmMessage {
+    text-align: center;
+    margin-top: 15px;
+    font-weight: 600;
+} 
+
+
+a {
+    color: #8B6F5A;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Dashboard Alarm Cards */
+
+
+/* Vertical Alarm Layout */
+
+#alarmList {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 20px;
+    width: 100%;
+}
+
+.alarm-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    min-height: 110px;
+    background: #FFF8E7;
+    border: 1px solid #D8C2A8;
+    border-radius: 16px;
+    padding: 20px 25px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.06);
+}
+
+.alarm-card-time {
+    font-size: 28px;
+    color: #4A1F2D;
+    margin: 0;
+    min-width: 150px;
+}
+
+.alarm-card p {
+    color: #8B6F5A;
+    margin: 5px 15px;
+    font-size: 15px;
+}
+
+.alarm-status {
+    display: inline-block;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.alarm-status.enabled {
+    background: #e1f5e7;
+    color: #267541;
+}
+
+.alarm-status.disabled {
+    background: #E8D8C3;
+    color: #8B6F5A;
+}
+
+/* Mobile responsive */
+@media (max-width: 600px) {
+    .alarm-card {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .alarm-card-time {
+        min-width: 100%;
+    }
+}
+
+
+.alarm-card {
+    background: #FFF8E7;
+    border: 1px solid #D8C2A8;
+    border-radius: 16px;
+    padding: 22px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.06);
+}
+
+.alarm-card-time {
+    font-size: 28px;
+    color: #4A1F2D;
+    margin: 0 0 15px;
+}
+
+.alarm-card p {
+    color: #8B6F5A;
+    margin: 10px 0;
+    font-size: 14px;
+}
+
+.alarm-status {
+    display: inline-block;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+.alarm-status.enabled {
+    background: #e1f5e7;
+    color: #267541;
+}
+
+.alarm-status.disabled {
+    background: #E8D8C3;
+    color: #8B6F5A;
+}
+
+/* ALARM SOUND PREVIEW */
+
+.sound-selection {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.sound-selection select {
+    width: 100%;
+}
+
+.preview-sound-button {
+    padding: 11px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #4A1F2D, #8B6F5A);
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.preview-sound-button:hover {
+    background: linear-gradient(135deg, #4A1F2D, #8B6F5A);
+}
+
+
+/* ==============================
+   ACTIVITY OVERLAY
+================================ */
+
+.activity-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+
+    background: rgba(20, 15, 18, 0.85);
+    backdrop-filter: blur(6px);
+}
+
+.activity-window {
+    width: 100%;
+    max-width: 850px;
+    height: 85vh;
+
+    background: #F5EBDD;
+    border-radius: 18px;
+    overflow: hidden;
+
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.4);
+}
+
+.activity-window iframe {
+    width: 100%;
+    height: 100%;
+
+    border: none;
+    display: block;
+}
+
+/* ==============================
+   MISSION ACCOMPLISHED MESSAGE
+================================ */
+
+.success-message {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 10000;
+
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+
+    background: rgba(35, 24, 27, 0.75);
+    backdrop-filter: blur(8px);
+}
+
+.success-card {
+    width: 100%;
+    max-width: 500px;
+
+    padding: 40px 28px;
+
+    text-align: center;
+
+    background: linear-gradient(
+        145deg,
+        #FFF9F0,
+        #F5EBDD,
+        #EAD8D0
+    );
+
+    border: 1px solid #D8BFB1;
+    border-radius: 25px;
+
+    box-shadow: 0 18px 50px rgba(0, 0, 0, 0.25);
+
+    animation: missionAppear 0.5s ease;
+}
+
+.success-emoji {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.success-card h1 {
+    color: #743D42;
+    font-size: 27px;
+    margin-bottom: 18px;
+}
+
+.success-card h2 {
+    color: #A66B42;
+    font-size: 21px;
+    margin-bottom: 20px;
+}
+
+.success-card p {
+    color: #654B48;
+    font-size: 17px;
+    margin: 15px 0;
+}
+
+.success-card h3 {
+    color: #743D42;
+    font-size: 19px;
+    margin-top: 22px;
+}
+
+.success-footer {
+    color: #A66B42;
+    font-size: 15px;
+    margin-top: 20px;
+}
+
+@keyframes missionAppear {
+    from {
+        opacity: 0;
+        transform: scale(0.85) translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
+
+/* SUCCESS MESSAGE BUTTON */
+
+.success-button {
+    margin-top: 25px;
+
+    padding: 13px 30px;
+
+    border: none;
+    border-radius: 30px;
+
+    background: linear-gradient(
+        135deg,
+        #743D42,
+        #A66B42
+    );
+
+    color: #FFF9F0;
+
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+.success-button:hover {
+    transform: scale(1.05);
+
+    box-shadow: 0 6px 18px rgba(116, 61, 66, 0.3);
+}
+
+
+/* =================================
+   ACT2WAKE FINAL THEME
+   MAIN APP ONLY
+================================= */
+
+/* USER MODE PAGE */
+
+.mode-container {
+    background:
+        radial-gradient(circle at top left, #b06261f7, transparent 35%),
+        radial-gradient(circle at bottom right, #d9a7c7, transparent 40%),
+        linear-gradient(135deg, #4b263f, #694259, #9b617b);
+}
+
+.mode-card {
+    background: rgba(255, 248, 243, 0.96);
+}
+
+.mode-icon {
+    background: linear-gradient(135deg, rgb(139, 51, 139), rgb(24, 3, 3));
+    color: #fff8f3;
+}
+
+.mode-card h1,
+.mode-card h2 {
+    color: #512b43;
+}
+
+.mode-tagline,
+.decorative-line,
+.mode-description {
+    color: #806b75;
+}
+
+.mode-button {
+    background: #fffaf8;
+    border-color: #e1c9d0;
+    color: #512b43;
+}
+
+.mode-button > i:first-child,
+.mode-button > i:last-child {
+    color: #a45d73;
+}
+
+.mode-button small {
+    color: #806b75;
+}
+
+.mode-button:hover {
+    background: #f8e9ed;
+    border-color: #b76e79;
+}
+
+
+/* LOGIN AND REGISTRATION PAGE */
+
+.login-container {
+    background:
+        radial-gradient(circle at top left, #f6c8b6 0%, transparent 35%),
+        radial-gradient(circle at bottom right, #d9a7c7 0%, transparent 40%),
+        linear-gradient(135deg, #4b263f, #6d3b58, #9b617b);
+}
+
+.login-box {
+    background: rgba(255, 248, 243, 0.96);
+}
+
+.alarm-icon {
+    background: linear-gradient(135deg, #b76e79, #d99a8c);
+    color: white;
+}
+
+.app-name,
+.login-box label {
+    color: #512b43;
+}
+
+.tagline,
+.small-line {
+    color: #806b75;
+}
+
+.selected-mode {
+    background: #f3e1e6;
+    color: #512b43;
+}
+
+.login-box label i {
+    color: #a45d73;
+}
+
+.login-box input {
+    background: #fffaf8;
+    border-color: #e1c9d0;
+    color: #512b43;
+}
+
+.login-box input:focus {
+    border-color: #b76e79;
+    background: #fffaf8;
+    box-shadow: 0 0 0 4px rgba(183, 110, 121, 0.15);
+}
+
+.login-box input::placeholder {
+    color: #a28b96;
+}
+
+.login-button {
+    background: linear-gradient(135deg, #8f4f6b, #c47b82);
+    color: white;
+}
+
+.login-button:hover {
+    background: linear-gradient(135deg, #70405a, #a45d73);
+}
+
+.back-button {
+    background: #f3e1e6;
+    color: #512b43;
+}
+
+.back-button:hover {
+    background: #e1c9d0;
+}
+
+.star {
+    color: rgba(255, 248, 243, 0.75);
+}
+
+
+/* DASHBOARD BACKGROUND */
+
+.dashboard-container {
+    background:
+        radial-gradient(circle at top left, #f6c8b6 0%, transparent 30%),
+        radial-gradient(circle at bottom right, #d9a7c7 0%, transparent 35%),
+        linear-gradient(135deg, #4b263f, #6d3b58, #9b617b);
+}
+
+
+/* DASHBOARD HEADER */
+
+.dashboard-header {
+    color: #fff8f3;
+}
+
+.brand-icon,
+.user-info {
+    background: rgba(255, 248, 243, 0.16);
+}
+
+.user-icon {
+    background: rgba(255, 248, 243, 0.2);
+}
+
+
+/* WELCOME SECTION */
+
+.welcome-section {
+    background: rgba(255, 248, 243, 0.96);
+}
+
+.welcome-small {
+    color: #806b75;
+}
+
+.welcome-section h2 {
+    color: #512b43;
+}
+
+.welcome-section h2 span {
+    color: #b76e79;
+}
+
+.welcome-section p:last-child {
+    color: #806b75;
+}
+
+
+/* COMMON DASHBOARD CARDS */
+
+.alarm-section,
+.activity-info,
+.how-section {
+    background: rgba(255, 248, 243, 0.96);
+}
+
+.section-heading h2 {
+    color: #512b43;
+}
+
+.section-heading h2 i {
+    color: #a45d73;
+}
+
+.section-heading p {
+    color: #806b75;
+}
+
+#alarmCount,
+.random-badge {
+    background: #f3e1e6;
+    color: #70405a;
+}
+
+
+/* BUTTONS */
+
+.add-alarm-button,
+.login-button,
+.save-alarm-button,
+.preview-sound-button {
+    background: linear-gradient(135deg, #8f4f6b, #c47b82);
+    color: white;
+}
+
+.add-alarm-button:hover,
+.preview-sound-button:hover {
+    background: linear-gradient(135deg, #70405a, #a45d73);
+}
+
+
+/* ALARM CARDS */
+
+.alarm-card {
+    background: #fffaf8;
+    border: 1px solid #e1c9d0;
+}
+
+.alarm-card:hover {
+    border-color: #b76e79;
+}
+
+.alarm-time-icon,
+.activity-icon,
+.step-number {
+    background: #f3e1e6;
+    color: #a45d73;
+}
+
+.alarm-time h3,
+.alarm-card-time {
+    color: #512b43;
+}
+
+.alarm-details,
+.alarm-card p {
+    color: #806b75;
+}
+
+.edit-button,
+.delete-button,
+.no-alarm button {
+    background: #f3e1e6;
+    color: #70405a;
+}
+
+.edit-button:hover,
+.delete-button:hover,
+.no-alarm button:hover {
+    background: #e1c9d0;
+}
+
+.toggle {
+    background: #c9b6bf;
+}
+
+.toggle.active {
+    background: #a45d73;
+}
+
+.toggle::after {
+    background: #fffaf8;
+}
+
+.alarm-status.enabled {
+    background: #f3e1e6;
+    color: #70405a;
+}
+
+.alarm-status.disabled {
+    background: #eee5e9;
+    color: #806b75;
+}
+
+
+/* NO ALARM MESSAGE */
+
+.no-alarm {
+    border-color: #e1c9d0;
+}
+
+.no-alarm-icon {
+    color: #b76e79;
+}
+
+.no-alarm h3 {
+    color: #512b43;
+}
+
+.no-alarm p {
+    color: #806b75;
+}
+
+
+/* ACTIVITY INFORMATION CARDS */
+
+.activity-card,
+.step {
+    background: #fffaf8;
+    border-color: #e1c9d0;
+}
+
+.activity-card h3,
+.step strong {
+    color: #512b43;
+}
+
+.activity-card p,
+.step p {
+    color: #806b75;
+}
+
+
+/* FOOTER */
+
+footer {
+    color: rgba(255, 248, 243, 0.8);
+}
+
+
+/* ADD / EDIT ALARM PAGE */
+
+.add-alarm-container {
+    background:
+        radial-gradient(circle at top left, #f6c8b6 0%, transparent 35%),
+        radial-gradient(circle at bottom right, #d9a7c7 0%, transparent 40%),
+        linear-gradient(135deg, #4b263f, #6d3b58, #9b617b);
+}
+
+.add-alarm-card {
+    background: rgba(255, 248, 243, 0.97);
+    box-shadow: 0 15px 40px rgba(40, 15, 35, 0.2);
+}
+
+.alarm-page-icon {
+    background: #f3e1e6;
+    color: #a45d73;
+}
+
+.add-alarm-card h1,
+.add-alarm-card > label,
+.status-label {
+    color: #512b43;
+}
+
+.alarm-page-subtitle {
+    color: #806b75;
+}
+
+.add-alarm-card input[type="time"],
+.add-alarm-card select {
+    background: #fffaf8;
+    border: 1px solid #e1c9d0;
+    color: #512b43;
+}
+
+.add-alarm-card input[type="time"]:focus,
+.add-alarm-card select:focus {
+    outline: none;
+    border-color: #b76e79;
+    box-shadow: 0 0 0 3px rgba(183, 110, 121, 0.13);
+}
+
+.day {
+    background: #f3e1e6;
+    color: #70405a;
+}
+
+.day:hover {
+    background: #e1c9d0;
+}
+
+.save-alarm-button {
+    background: linear-gradient(135deg, #8f4f6b, #c47b82);
+}
+
+.save-alarm-button:hover {
+    background: linear-gradient(135deg, #70405a, #a45d73);
+}
+
+.cancel-alarm-button {
+    background: #f3e1e6;
+    color: #512b43;
+}
+
+.cancel-alarm-button:hover {
+    background: #e1c9d0;
+}
+
+#alarmMessage {
+    color: #70405a;
+}
+
+a {
+    color: #a45d73;
+}
+
+
+/* SOUND PREVIEW */
+
+.preview-sound-button {
+    background: linear-gradient(135deg, #8f4f6b, #c47b82);
+}
+
+
+/* ACTIVITY OVERLAY ON DASHBOARD */
+
+.activity-overlay {
+    background: rgba(45, 25, 42, 0.88);
+}
+
+.activity-window {
+    background: #fff8f3;
+}
+
+
+/* SUCCESS MESSAGE */
+
+.success-message {
+    background: rgba(45, 25, 42, 0.78);
+}
+
+.success-card {
+    background: linear-gradient(145deg, #fffaf8, #f8e9ed, #f3e1e6);
+    border: 1px solid #e1c9d0;
+}
+
+.success-card h1,
+.success-card h3 {
+    color: #512b43;
+}
+
+.success-card h2,
+.success-footer {
+    color: #a45d73;
+}
+
+.success-card p {
+    color: #806b75;
+}
+
+.success-button {
+    background: linear-gradient(135deg, #8f4f6b, #c47b82);
+    color: #fff8f3;
+}
+
+.success-button:hover {
+    background: linear-gradient(135deg, #70405a, #a45d73);
+    box-shadow: 0 6px 18px rgba(116, 61, 90, 0.3);
+}

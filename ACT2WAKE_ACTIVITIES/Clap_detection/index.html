@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ACT2WAKE - Clap Detection</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>ACT2WAKE</h1>
+        <p class="subtitle">Clap your way to wakefulness!</p>
+
+        <div class="activity-box">
+
+            <h2>Clap Detection</h2>
+
+            <p id="instruction">
+                Click the button and clap your hands!
+            </p>
+
+            <div class="clap-icon">👏</div>
+
+            <button onclick="startClapDetection()">
+                Start Detection
+            </button>
+
+            <p id="clapStatus"></p>
+
+        </div>
+
+    </div>
+
+    <script src="clap.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ACT2WAKE - Login</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Poppins:wght@400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+
+<body>
+
+    <div class="login-container">
+
+        <!-- Decorative stars -->
+        <div class="star star-one">✦</div>
+        <div class="star star-two">✦</div>
+        <div class="star star-three">✧</div>
+
+
+        <div class="login-box">
+
+            <!-- Alarm Icon -->
+            <div class="alarm-icon">
+                <i class="fa-solid fa-bell"></i>
+            </div>
+
+
+            <!-- App Name -->
+            <h1 class="app-name">
+                ACT2WAKE
+            </h1>
+
+
+            <!-- Tagline -->
+            <p class="tagline">
+                Your Alarm just got Smarter
+            </p>
+
+
+            <!-- Small decorative heading -->
+            <div class="small-line">
+                <span>✦</span>
+                <span>AI-BASED SMART ALARM</span>
+                <span>✦</span>
+            </div>
+
+
+            <!-- Selected User Mode -->
+            <p id="selectedMode" class="selected-mode">
+                User Mode
+            </p>
+
+
+            <!-- Username -->
+            <label for="username">
+                <i class="fa-solid fa-user"></i>
+                Username
+            </label>
+
+            <input type="text" id="username" placeholder="Enter your username">
+
+
+            <!-- Password -->
+            <label for="password">
+                <i class="fa-solid fa-lock"></i>
+                Password
+            </label>
+
+            <input type="password" id="password" placeholder="Enter your password">
+
+
+            <!-- Login Button -->
+            <button onclick="loginUser()" class="login-button">
+
+                <i class="fa-solid fa-right-to-bracket"></i>
+                Login
+
+            </button>
+            <p>
+                Don't have an account?
+                <a href="register.html">Create Account</a>
+            </p>
+
+
+            <!-- Error Message -->
+            <p id="errorMessage" class="error-message">
+            </p>
+
+
+            <!-- Back Button -->
+            <button class="back-button" onclick="goBack()">
+
+                <i class="fa-solid fa-arrow-left"></i>
+                Back
+
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>

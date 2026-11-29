@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ACT2WAKE - Add Alarm</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="add-alarm-container">
+
+        <div class="add-alarm-card">
+
+            <!-- Heading -->
+            <div class="alarm-page-icon">
+                <i class="fa-solid fa-bell"></i>
+            </div>
+
+            <h1>Add New Alarm</h1>
+
+            <p class="alarm-page-subtitle">
+                Set your wake-up alarm
+            </p>
+
+
+            <!-- Alarm Time -->
+            <label for="alarmTime">
+                <i class="fa-solid fa-clock"></i>
+                Alarm Time
+            </label>
+
+            <input type="time" id="alarmTime">
+
+
+            <!-- Repeat Days -->
+            <label>
+                <i class="fa-solid fa-calendar-days"></i>
+                Repeat Days
+            </label>
+
+            <div class="days-container">
+
+                <label class="day">
+                    <input type="checkbox" value="Monday">
+                    Mon
+                </label>
+
+                <label class="day">
+                    <input type="checkbox" value="Tuesday">
+                    Tue
+                </label>
+
+                <label class="day">
+                    <input type="checkbox" value="Wednesday">
+                    Wed
+                </label>
+
+                <label class="day">
+                    <input type="checkbox" value="Thursday">
+                    Thu
+                </label>
+
+                <label class="day">
+                    <input type="checkbox" value="Friday">
+                    Fri
+                </label>
+
+                <label class="day">
+                    <input type="checkbox" value="Saturday">
+                    Sat
+                </label>
+
+                <label class="day">
+                    <input type="checkbox" value="Sunday">
+                    Sun
+                </label>
+
+            </div>
+
+
+            
+<!-- Alarm Sound -->
+<label for="alarmSound">
+    <i class="fa-solid fa-volume-high"></i>
+    Alarm Sound
+</label>
+
+<div class="sound-selection">
+
+    <select id="alarmSound">
+    <option value="ringtone">Classic Alarm</option>
+    <option value="WakeUp">Wake Up ringtone</option>
+    <option value="Siren voice">Siren Voice</option>
+</select>
+
+    <button type="button" class="preview-sound-button"
+        onclick="previewAlarmSound()">
+        <i class="fa-solid fa-play"></i>
+        Preview Sound
+    </button>
+
+</div>
+
+<audio id="soundPreview"></audio>
+
+
+            <!-- Enable / Disable -->
+            <label class="status-label">
+                <i class="fa-solid fa-power-off"></i>
+                Alarm Status
+            </label>
+
+            <div class="status-container">
+
+                <label>
+                    <input type="radio" name="status" value="enabled" checked>
+                    Enabled
+                </label>
+
+                <label>
+                    <input type="radio" name="status" value="disabled">
+                    Disabled
+                </label>
+
+            </div>
+
+
+            <!-- Buttons -->
+            <div class="alarm-buttons">
+
+                <button class="save-alarm-button" onclick="saveAlarm()">
+                    <i class="fa-solid fa-check"></i>
+                    Save Alarm
+                </button>
+
+                <button class="cancel-alarm-button" onclick="goToDashboard()">
+                    <i class="fa-solid fa-arrow-left"></i>
+                    Cancel
+                </button>
+
+            </div>
+
+            <p id="alarmMessage"></p>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

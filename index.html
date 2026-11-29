@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>ACT2WAKE</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Poppins:wght@400;500;600&display=swap"
+          rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="mode-container">
+
+        <div class="mode-card">
+
+            <!-- Alarm Icon -->
+            <div class="mode-icon">
+                <i class="fa-solid fa-bell"></i>
+            </div>
+
+            <!-- App Name -->
+            <h1>ACT2WAKE</h1>
+
+            <p class="mode-tagline">
+                “Still sleepy? I have  got a plan.”
+            </p>
+
+            <div class="decorative-line">
+                ✦ ✦ ✦
+            </div>
+
+            <h2>Choose Your Mode</h2>
+
+            <p class="mode-description">
+                Select how you want to use ACT2WAKE
+            </p>
+
+
+            <!-- Single User -->
+            <button class="mode-button"
+                    onclick="selectMode('Single User')">
+
+                <i class="fa-solid fa-user"></i>
+
+                <span>
+                    <strong>Single User</strong>
+                    <small>For individual user</small>
+                </span>
+
+                <i class="fa-solid fa-arrow-right"></i>
+
+            </button>
+
+
+            <!-- Family / Hostel -->
+            <button class="mode-button"
+                    onclick="selectMode('Family/Hostel')">
+
+                <i class="fa-solid fa-users"></i>
+
+                <span>
+                    <strong>Family / Hostel</strong>
+                    <small>For hosteller/family</small>
+                </span>
+
+                <i class="fa-solid fa-arrow-right"></i>
+
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

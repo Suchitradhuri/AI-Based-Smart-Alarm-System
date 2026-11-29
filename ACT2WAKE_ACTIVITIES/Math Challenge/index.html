@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ACT2WAKE - Activities</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>ACT2WAKE</h1>
+        <p class="subtitle">Complete your challenge to wake up!</p>
+
+        <div class="activity-box">
+
+            <h2>Math Challenge</h2>
+
+            <p id="question">
+                Press the button to get your question.
+            </p>
+
+            <input
+                type="number"
+                id="answer"
+                placeholder="Enter your answer"
+            >
+
+            <button onclick="checkAnswer()">Submit Answer</button>
+
+            <button onclick="generateQuestion()">New Question</button>
+
+            <p id="result"></p>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

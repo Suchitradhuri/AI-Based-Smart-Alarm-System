@@ -1,0 +1,123 @@
+
+/* General Page Styling */
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+
+    background:
+        radial-gradient(
+            circle at top left,
+            #f6c8b6 0%,
+            transparent 35%
+        ),
+        radial-gradient(
+            circle at bottom right,
+            #d9a7c7 0%,
+            transparent 40%
+        ),
+        linear-gradient(
+            135deg,
+            #4b263f,
+            #6d3b58,
+            #9b617b
+        );
+
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+    min-height: 100vh;
+    box-sizing: border-box;
+}
+
+/* Main Container */
+.container {
+    max-width: 450px;
+    margin: 60px auto;
+}
+
+/* Heading */
+h1 {
+    color: #fff8f3;
+    font-family: 'Cinzel', serif;
+    font-size: 36px;
+    letter-spacing: 4px;
+}
+
+.subtitle {
+    color: #f5e5e7;
+    font-size: 13px;
+}
+
+/* Activity Card */
+.activity-box {
+    background: rgba(255, 248, 243, 0.97);
+    padding: 30px;
+    border-radius: 25px;
+    box-shadow: 0 20px 50px rgba(35, 15, 30, 0.30);
+}
+
+/* Activity Heading */
+h2 {
+    color: #512b43;
+}
+
+/* Sentence Display */
+#sentence {
+    font-size: 22px;
+    font-weight: bold;
+    color: #70405a;
+    margin: 25px 0;
+    line-height: 1.5;
+}
+
+/* Microphone Button */
+button {
+    padding: 13px 22px;
+    margin: 10px;
+    border: none;
+    border-radius: 11px;
+
+    background: linear-gradient(
+        135deg,
+        #8f4f6b,
+        #c47b82
+    );
+
+    color: white;
+    cursor: pointer;
+    font-family: 'Poppins', Arial, sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    transition: 0.3s;
+
+    box-shadow: 0 8px 18px rgba(110, 55, 80, 0.25);
+}
+
+button:hover {
+    background: linear-gradient(
+        135deg,
+        #70405a,
+        #a45d73
+    );
+
+    transform: translateY(-2px);
+}
+
+button:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* Spoken Text */
+#speechResult {
+    margin-top: 20px;
+    color: #806b75;
+    font-size: 14px;
+}
+
+/* Result Message */
+#speechStatus {
+    font-weight: bold;
+    margin-top: 15px;
+    color: #70405a;
+}
