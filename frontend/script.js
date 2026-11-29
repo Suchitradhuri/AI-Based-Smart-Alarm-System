@@ -1,3 +1,4 @@
+const API_BASE_URL = "https://act2wake-backend.onrender.com";
 // =====================================================
 // INDEX PAGE (index.html)
 // =====================================================
@@ -49,7 +50,7 @@ async function loginUser() {
 
     try {
 
-        const response = await fetch("http://127.0.0.1:5000/api/login", {
+        const response = await fetch(`${API_BASE_URL}/api/login`, {
 
             method: "POST",
 
@@ -159,7 +160,7 @@ async function saveAlarm() {
 
             // UPDATE EXISTING ALARM
             response = await fetch(
-                `http://127.0.0.1:5000/api/alarms/${editId}`,
+                `${API_BASE_URL}/api/alarms/${editId}`,
                 {
                     method: "PUT",
                     headers: {
@@ -172,8 +173,9 @@ async function saveAlarm() {
         } else {
 
             // SAVE NEW ALARM
-            response = await fetch(
-                "http://127.0.0.1:5000/api/alarms",
+            // SAVE NEW ALARM
+response = await fetch(
+    API_BASE_URL + "/api/alarms",
                 {
                     method: "POST",
                     headers: {
@@ -228,7 +230,7 @@ async function loadAlarms() {
     try {
 
         const response = await fetch(
-            `http://127.0.0.1:5000/api/alarms?user_id=${userId}`
+            `${API_BASE_URL}/api/alarms?user_id=${userId}`
         );
 
         const data = await response.json();
@@ -483,7 +485,7 @@ async function disableOneTimeAlarm(alarm) {
     try {
 
         const response = await fetch(
-            `http://127.0.0.1:5000/api/alarms/${alarm.id}/status`,
+            `${API_BASE_URL}/api/alarms/${alarm.id}/status`,
             {
                 method: "PUT",
 
@@ -687,7 +689,7 @@ async function refreshScheduledAlarms() {
     try {
 
         const response = await fetch(
-            `http://127.0.0.1:5000/api/alarms?user_id=${userId}`
+            `${API_BASE_URL}/api/alarms?user_id=${userId}`
         );
 
         const data = await response.json();
@@ -759,7 +761,7 @@ async function toggleAlarm(alarmId, currentStatus) {
     try {
 
         const response = await fetch(
-            `http://127.0.0.1:5000/api/alarms/${alarmId}/status`,
+            `${API_BASE_URL}/api/alarms/${alarmId}/status`,
             {
                 method: "PUT",
 
@@ -809,7 +811,7 @@ async function deleteAlarm(alarmId) {
     try {
 
         const response = await fetch(
-            `http://127.0.0.1:5000/api/alarms/${alarmId}`,
+            `${API_BASE_URL}/api/alarms/${alarmId}`,
             {
                 method: "DELETE",
 
@@ -871,7 +873,7 @@ document.addEventListener("DOMContentLoaded", async function () {
     try {
 
         const response = await fetch(
-            `http://127.0.0.1:5000/api/alarms?user_id=${userId}`
+            `${API_BASE_URL}/api/alarms?user_id=${userId}`
         );
 
         if (!response.ok) {
