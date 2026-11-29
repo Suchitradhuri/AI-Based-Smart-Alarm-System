@@ -1,3 +1,4 @@
+import os
 from flask_cors import CORS
 from flask import Flask, request, jsonify
 from extensions import db
@@ -9,7 +10,19 @@ app = Flask(__name__)
 CORS(app)
 
 # Configure SQLite database
-app.config["SQLALCHEMY_DATABASE_URI"] = "sqlite:///act2wake.db"
+database_url = os.environ.get(
+    "DATABASE_URL",
+    "sqlite:///act2wake.db"
+)
+
+if database_url.startswith("postgres://"):
+    database_url = database_url.replace(
+        "postgres://",
+        "postgresql://",
+        1
+    )
+
+app.config["SQLALCHEMY_DATABASE_URI"] = database_url
 app.config["SQLALCHEMY_TRACK_MODIFICATIONS"] = False
 
 # Connect database with Flask
