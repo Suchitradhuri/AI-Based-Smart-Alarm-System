@@ -54,3 +54,35 @@ ACT2WAKE is an AI-Based Smart Alarm System designed to help users wake up on tim
 
 ## Project Status
 Successfully developed and tested on localhost.
+
+## Project Developers
+
+This project was collaboratively developed by:
+
+### 1. Suchitra Dhuri
+**Role: Main Application Development**
+
+Contributions:
+- User Mode Selection
+- Login and Registration
+- Dashboard Development
+- Add, Edit and Delete Alarm Functionality
+- Flask Backend Development
+- Database Integration
+- Alarm Scheduling and Management
+
+### 2. Yash Gadilkar
+**Role: Activity Modules and Integration**
+
+Contributions:
+- Math Challenge Activity
+- Read a Sentence Aloud Activity
+- Clap Detection Activity
+- Integration of Activities with the Main Alarm System
+- Stopping the Alarm after Successful Activity Completion
+- Mission Accomplished / Thank You Message Interface
+
+### Technologies Used
+HTML, CSS, JavaScript, Python, Flask and SQLite.
+
+**Project:** ACT2WAKE – AI-Based Smart Alarm System
